@@ -1,0 +1,6 @@
+--!nocheck
+local function Serialize(id, payload)
+    local header = string.char(0x02, 0xAF, id)
+    local footer = string.char(0x03)
+    return header .. payload .. footer
+end
